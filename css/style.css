@@ -300,6 +300,22 @@ body {
   display: block;
 }
 
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.footer-brand p {
+  margin: 0;
+}
+
+.footer-logo {
+  height: 24px;
+  width: auto;
+  display: block;
+}
+
 .brand-logo {
   height: 54px;
   width: auto;
