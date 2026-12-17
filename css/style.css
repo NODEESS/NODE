@@ -43,12 +43,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 76px;
+  height: 80px;
 }
 
 .brand-mark {
   font-weight: 700;
-  font-size: 1.05rem;
+  font-size: 1.45rem;
   letter-spacing: 0.14em;
   text-decoration: none;
   color: var(--ink);
@@ -60,9 +60,9 @@ body {
 
 .mono-badge {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   font-weight: 600;
-  padding: 0.25rem 0.6rem;
+  padding: 0.35rem 0.75rem;
   border: 1px solid var(--ink);
   border-radius: 2px;
   letter-spacing: 0.04em;
