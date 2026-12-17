@@ -15,11 +15,11 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-        <a href="index.html" class="brand-mark">
+      <a href="index.html" class="brand-mark">
         <img src="assets/logo_colori-no.svg" alt="" class="brand-icon">
         NODE
-        </a>
-      <span class="mono-badge">LAB ARCHIVE</span>
+      </a>
+  <span class="mono-badge">LAB ARCHIVE</span>
     </div>
   </header>
 
@@ -34,26 +34,53 @@
 
     <section class="panel">
       <p class="section-label">ARCHIVIO LOTTI</p>
-      <div class="lotto-list">
-        <a href="lotto.html?id=PM01-2612-01" class="lotto-list-item">
-          <div>
-            <h2 class="lotto-list-title">Rosmarino</h2>
-            <p class="botanical-name">Salvia rosmarinus</p>
-          </div>
-          <div class="lotto-list-meta">
-            <span class="mono-code">PM01-2612-01</span>
-            <span class="arrow">&rarr;</span>
-          </div>
-        </a>
-      </div>
+      <div class="lotto-list" id="lotto-list"></div>
     </section>
   </main>
 
-<footer class="site-footer container">
-  <div class="footer-brand">
-    <img src="assets/logo_black-no.svg" alt="NODE" class="footer-logo">
-    <p>&copy; 2026 NODE — Laboratorio Botanico</p>
-  </div>
-</footer>
+  <footer class="site-footer container">
+    <div class="footer-brand">
+      <img src="assets/logo_black-no.svg" alt="NODE" class="footer-logo">
+      <p>&copy; 2026 NODE — Laboratorio Botanico</p>
+    </div>
+  </footer>
+
+  <script>
+    const lista = document.getElementById('lotto-list');
+
+    fetch('data/lotti.json')
+      .then((res) => {
+        if (!res.ok) throw new Error('Impossibile caricare lotti.json');
+        return res.json();
+      })
+      .then((lotti) => {
+        const voci = Object.entries(lotti).reverse(); // più recenti in alto
+
+        if (voci.length === 0) {
+          lista.innerHTML = '<p class="botanical-name">Nessun lotto disponibile.</p>';
+          return;
+        }
+
+        voci.forEach(([id, dati]) => {
+          const link = document.createElement('a');
+          link.href = `lotto.html?id=${encodeURIComponent(id)}`;
+          link.className = 'lotto-list-item';
+          link.innerHTML = `
+            <div>
+              <h2 class="lotto-list-title">${dati.titolo}</h2>
+              <p class="botanical-name">${dati.nome_botanico}</p>
+            </div>
+            <div class="lotto-list-meta">
+              <span class="mono-code">${id}</span>
+              <span class="arrow">&rarr;</span>
+            </div>
+          `;
+          lista.appendChild(link);
+        });
+      })
+      .catch(() => {
+        lista.innerHTML = '<p class="botanical-name">Errore nel caricamento dell\'archivio.</p>';
+      });
+  </script>
 </body>
 </html>

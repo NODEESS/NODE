@@ -184,13 +184,47 @@ body {
   text-align: right;
 }
 
+/* Spaziatura verticale tra i singoli riquadri */
+.lotto-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Stile base del singolo riquadro lotto */
 .lotto-list-item {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 1.15rem 1.35rem;
+  border: 1px solid #e2dfd7; /* bordo sottile coerente con il pannello */
+  border-radius: 6px;
+  background-color: #faf9f6; /* leggero stacco rispetto al bianco del panel */
   text-decoration: none;
   color: inherit;
-  padding: 0.5rem 0;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Evidenziazione al passaggio del mouse */
+.lotto-list-item:hover {
+  border-color: var(--ink);
+  background-color: #f3f1eb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Animazione discreta della freccia */
+.lotto-list-item .arrow {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.lotto-list-item:hover .arrow {
+  transform: translateX(4px);
 }
 
 .lotto-list-title {
@@ -326,6 +360,30 @@ body {
   height: 54px;
   width: auto;
   display: block;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1rem;
+}
+
+.breadcrumb-link {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.65;
+  transition: opacity 0.2s ease, text-decoration 0.2s ease;
+}
+
+.breadcrumb-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  opacity: 0.4;
 }
 
 @media (max-width: 520px) {

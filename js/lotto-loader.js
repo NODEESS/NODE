@@ -27,6 +27,11 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const lottoId = rawId.trim().toUpperCase();
 
+  const breadcrumbId = document.getElementById('breadcrumb-lotto-id');
+  if (breadcrumbId && lottoId) {
+    breadcrumbId.textContent = lottoId;
+  }
+
   try {
     const response = await fetch("data/lotti.json");
     if (!response.ok) {
