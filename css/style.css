@@ -392,17 +392,24 @@ body {
   white-space: nowrap;
 }
 
-/* Su smartphone: manda il breadcrumb su una riga pulita sotto al logo */
 @media (max-width: 600px) {
+  .site-header {
+    height: auto;
+  }
+
   .header-inner {
+    height: auto;
+    min-height: 0;
     flex-wrap: wrap;
     gap: 0.75rem;
+    padding-top: 0.85rem;
+    padding-bottom: 0.85rem;
   }
 
   .breadcrumb {
     width: 100%;
     font-size: 0.72rem;
-    padding-top: 0.5rem;
+    padding-top: 0.6rem;
     border-top: 1px solid #e2dfd7;
   }
 }
