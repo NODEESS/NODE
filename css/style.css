@@ -297,7 +297,7 @@ body {
 }
 
 .brand-logo {
-  height: 32px; /* Regola l'altezza (es. 28px - 36px) in base alle proporzioni del tuo SVG */
+  height: 36px;
   width: auto;
   display: block;
 }
