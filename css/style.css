@@ -43,7 +43,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 60px;
+  height: 76px;
 }
 
 .brand-mark {
@@ -297,7 +297,7 @@ body {
 }
 
 .brand-logo {
-  height: 36px;
+  height: 54px;
   width: auto;
   display: block;
 }
