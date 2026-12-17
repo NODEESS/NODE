@@ -2,7 +2,7 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 512 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
     <path d="M345,17C395.224,17 436,57.776 436,108L436,407C436,457.224 395.224,498 345,498L163,498C112.776,498 72,457.224 72,407L72,108C72,57.776 112.776,17 163,17L345,17Z" style="fill:rgb(250,249,246);"/>
-    <g transform="matrix(0.684822,0,0,0.684822,243.368785,258.255681)">
+    <g transform="matrix(0.638669,0,0,0.638669,249.464939,258.755681)">
         <g transform="matrix(1,0,0,1,-214.583333,-379.166667)">
             <g transform="matrix(4.166667,0,0,4.166667,0,0)">
                 <rect id="Tavola-da-disegno1" affinity:id="Tavola da disegno1" x="0" y="0" width="103" height="182" style="fill:none;"/>
