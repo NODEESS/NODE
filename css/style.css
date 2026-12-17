@@ -292,6 +292,12 @@ body {
 .brand-mark {
   display: inline-flex;
   align-items: center;
+  gap: 0.55rem;
+  font-weight: 700;
+  font-size: 1.45rem;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  color: var(--ink);
 }
 
 .brand-icon {
@@ -311,7 +317,7 @@ body {
 }
 
 .footer-logo {
-  height: 24px;
+  height: 34px;
   width: auto;
   display: block;
 }
