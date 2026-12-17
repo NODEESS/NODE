@@ -386,6 +386,27 @@ body {
   opacity: 0.4;
 }
 
+/* Impedisce al testo e al codice lotto di spezzarsi su due righe */
+.breadcrumb-link,
+.breadcrumb .mono-badge {
+  white-space: nowrap;
+}
+
+/* Su smartphone: manda il breadcrumb su una riga pulita sotto al logo */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .breadcrumb {
+    width: 100%;
+    font-size: 0.72rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e2dfd7;
+  }
+}
+
 @media (max-width: 520px) {
   .summary-grid {
     grid-template-columns: 1fr;
