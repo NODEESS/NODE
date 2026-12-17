@@ -1,11 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NODE -- Laboratorio Botanico</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NODE — Laboratorio Botanico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>NODE — Laboratorio Botanico</h1>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark">NODE</a>
+      <span class="mono-badge">LAB ARCHIVE</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="section-label">EST. 2026</p>
+      <h1 class="hero-title">Oli essenziali artigianali tracciati per singolo lotto.</h1>
+      <p class="hero-subtitle">
+        Ogni flacone è collegato a un passaporto digitale che documenta pianta madre, raccolta, distillazione e parametri di resa.
+      </p>
+    </section>
+
+    <section class="panel">
+      <p class="section-label">ARCHIVIO LOTTI</p>
+      <div class="lotto-list">
+        <a href="lotto.html?id=PM01-2612-01" class="lotto-list-item">
+          <div>
+            <h2 class="lotto-list-title">Rosmarino</h2>
+            <p class="botanical-name">Salvia rosmarinus</p>
+          </div>
+          <div class="lotto-list-meta">
+            <span class="mono-code">PM01-2612-01</span>
+            <span class="arrow">&rarr;</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; 2026 NODE — Laboratorio Botanico</p>
+  </footer>
 </body>
 </html>

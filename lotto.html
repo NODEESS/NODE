@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NODE — Scheda Lotto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark">NODE</a>
+      <span id="lotto-id" class="mono-badge">—</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="error-box" class="error-box" hidden>
+      <p class="section-label">ERRORE ARCHIVIO</p>
+      <h1 class="hero-title">Lotto non disponibile</h1>
+      <p id="error-msg" class="hero-subtitle"></p>
+      <a href="index.html" class="btn-outline">&larr; Torna all'archivio</a>
+    </div>
+
+    <div id="lotto-content">
+      <section class="hero lotto-hero">
+        <p class="section-label">PASSAPORTO DIGITALE</p>
+        <h1 id="lotto-titolo" class="hero-title">Caricamento...</h1>
+        <p id="lotto-botanico" class="botanical-name large"></p>
+        <p id="lotto-origine" class="lotto-origin"></p>
+      </section>
+
+      <section class="panel summary-grid">
+        <div class="meta-item">
+          <span class="meta-label">Metodo</span>
+          <span id="val-metodo" class="meta-value">—</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Raccolta</span>
+          <span id="val-raccolta" class="meta-value mono">—</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Produzione</span>
+          <span id="val-produzione" class="meta-value mono">—</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Formato</span>
+          <span id="val-volume" class="meta-value mono">—</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <p class="section-label">SCHEDA TECNICA</p>
+        <dl class="specs-list">
+          <div class="spec-row">
+            <dt>Biomassa fresca</dt>
+            <dd id="val-biomassa" class="mono">—</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Resa estrattiva</dt>
+            <dd id="val-resa" class="mono">—</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Densità</dt>
+            <dd id="val-densita" class="mono">—</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Chemiotipo</dt>
+            <dd id="val-chemiotipo">—</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Profilo olfattivo</dt>
+            <dd id="val-note">—</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="timeline-section">
+        <p class="section-label">TIMELINE DI PRODUZIONE</p>
+        <div id="timeline-container" class="timeline-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; 2026 NODE — Laboratorio Botanico</p>
+  </footer>
+
+  <script src="js/lotto-loader.js"></script>
+</body>
+</html>

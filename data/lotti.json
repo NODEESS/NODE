@@ -1,0 +1,44 @@
+{
+  "PM01-2612-01": {
+    "titolo": "Rosmarino",
+    "nome_botanico": "Salvia rosmarinus",
+    "origine": "Pianta Madre 01 — Piacenza",
+    "metodo": "Distillazione in corrente di vapore",
+    "raccolta": "12-2026",
+    "produzione": "02-2027",
+    "volume": "10 ml",
+    "parametri": {
+      "biomassa_g": "In fase di lavorazione",
+      "resa": "In fase di lavorazione",
+      "densita": "In fase di lavorazione",
+      "chemiotipo": "1,8-Cineolo / Canfora / α-Pinene",
+      "note_olfattive": "Apertura balsamica netta, erbacea e resinosa con fondo legnoso pulito."
+    },
+    "timeline": [
+      {
+        "fase": "01 / Pianta Madre",
+        "data": "2026-12-10",
+        "descrizione": "Selezione dei rami apicali maturi prima del taglio invernale.",
+        "immagine": "assets/lotti/PM01-2612-01/01-pianta.jpg"
+      },
+      {
+        "fase": "02 / Raccolta e Mondatura",
+        "data": "2026-12-12",
+        "descrizione": "Separazione manuale delle foglie dai fusti legnosi per ottimizzare la resa.",
+        "immagine": "assets/lotti/PM01-2612-01/02-taglio.jpg"
+      },
+      {
+        "fase": "03 / Distillazione",
+        "data": "2026-12-13",
+        "descrizione": "Estrazione in corrente di vapore a pressione atmosferica.",
+        "immagine": "assets/lotti/PM01-2612-01/03-distillazione.jpg"
+      },
+      {
+        "fase": "04 / Decantazione e Maturazione",
+        "data": "2027-02-01",
+        "descrizione": "Separazione dall'idrolato, filtrazione e riposo al buio prima dell'imbottigliamento.",
+        "immagine": "assets/lotti/PM01-2612-01/04-separazione.jpg"
+      }
+    ]
+  }
+}
