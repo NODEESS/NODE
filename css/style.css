@@ -47,11 +47,9 @@ body {
 }
 
 .brand-mark {
-  font-weight: 700;
-  font-size: 1.45rem;
-  letter-spacing: 0.14em;
-  text-decoration: none;
-  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
 }
 
 .mono {
@@ -294,6 +292,12 @@ body {
 .brand-mark {
   display: inline-flex;
   align-items: center;
+}
+
+.brand-icon {
+  height: 28px;
+  width: auto;
+  display: block;
 }
 
 .brand-logo {
