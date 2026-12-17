@@ -291,6 +291,17 @@ body {
   font-family: var(--font-mono);
 }
 
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+}
+
+.brand-logo {
+  height: 32px; /* Regola l'altezza (es. 28px - 36px) in base alle proporzioni del tuo SVG */
+  width: auto;
+  display: block;
+}
+
 @media (max-width: 520px) {
   .summary-grid {
     grid-template-columns: 1fr;
