@@ -17,7 +17,7 @@
     "timeline": [
       {
         "fase": "01 / Pianta Madre",
-        "data": "2026-12-10",
+        "data": "2026-12-17",
         "descrizione": "Selezione dei rami apicali maturi prima del taglio invernale.",
         "immagine": "assets/lotti/PM01-2612-01/01-pianta.jpg"
       },
@@ -25,7 +25,7 @@
         "fase": "02 / Raccolta e Mondatura",
         "data": "2026-12-12",
         "descrizione": "Separazione manuale delle foglie dai fusti legnosi per ottimizzare la resa.",
-        "immagine": "assets/lotti/PM01-2612-01/02-taglio.jpg"
+        "immagine": "assets/lotti/PM01-2612-01/02-raccolta.jpg"
       },
       {
         "fase": "03 / Distillazione",
